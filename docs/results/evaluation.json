@@ -1,0 +1,3997 @@
+{
+  "units": {
+    "total": 142,
+    "malicious": 38,
+    "benign": 104
+  },
+  "instances": 13,
+  "bucket_minutes": 15,
+  "thresholds": {
+    "ml_alert_threshold": 0.99,
+    "hybrid_risk_threshold": 45.0
+  },
+  "configurations": {
+    "rules_only": {
+      "available": true,
+      "unit_metrics": {
+        "tp": 38,
+        "fp": 19,
+        "fn": 0,
+        "tn": 85,
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "false_positive_rate": 0.1827
+      },
+      "alerts": 39,
+      "alerts_matching_attacks": 20,
+      "alerts_not_matching_attacks": 19,
+      "instances_detected": "13/13",
+      "instance_recall": 1.0,
+      "detection_latency_seconds": {
+        "mean": 105.4,
+        "median": 90.0
+      }
+    },
+    "ml_only": {
+      "available": true,
+      "unit_metrics": {
+        "tp": 12,
+        "fp": 1,
+        "fn": 26,
+        "tn": 103,
+        "precision": 0.9231,
+        "recall": 0.3158,
+        "f1": 0.4706,
+        "false_positive_rate": 0.0096
+      },
+      "alerts": 13,
+      "alerts_matching_attacks": 12,
+      "alerts_not_matching_attacks": 1,
+      "instances_detected": "10/13",
+      "instance_recall": 0.7692,
+      "detection_latency_seconds": {
+        "mean": 630.0,
+        "median": 600.0
+      }
+    },
+    "hybrid": {
+      "available": true,
+      "unit_metrics": {
+        "tp": 38,
+        "fp": 2,
+        "fn": 0,
+        "tn": 102,
+        "precision": 0.95,
+        "recall": 1.0,
+        "f1": 0.9744,
+        "false_positive_rate": 0.0192
+      },
+      "alerts": 22,
+      "alerts_matching_attacks": 20,
+      "alerts_not_matching_attacks": 2,
+      "instances_detected": "13/13",
+      "instance_recall": 1.0,
+      "detection_latency_seconds": {
+        "mean": 105.4,
+        "median": 90.0
+      }
+    }
+  },
+  "per_technique_instances_detected": {
+    "T1110": {
+      "instances": 5,
+      "rules_only": 5,
+      "ml_only": 4,
+      "hybrid": 5
+    },
+    "T1078": {
+      "instances": 3,
+      "rules_only": 3,
+      "ml_only": 1,
+      "hybrid": 3
+    },
+    "T1087": {
+      "instances": 3,
+      "rules_only": 3,
+      "ml_only": 3,
+      "hybrid": 3
+    },
+    "T1098": {
+      "instances": 3,
+      "rules_only": 3,
+      "ml_only": 3,
+      "hybrid": 3
+    },
+    "T1567": {
+      "instances": 3,
+      "rules_only": 3,
+      "ml_only": 3,
+      "hybrid": 3
+    }
+  },
+  "per_technique": {
+    "T1078": {
+      "instances": 3,
+      "malicious_units": 4,
+      "rules_only": {
+        "instances_detected": 3,
+        "units_flagged": 4,
+        "unit_recall": 1.0
+      },
+      "ml_only": {
+        "instances_detected": 1,
+        "units_flagged": 2,
+        "unit_recall": 0.5
+      },
+      "hybrid": {
+        "instances_detected": 3,
+        "units_flagged": 4,
+        "unit_recall": 1.0
+      }
+    },
+    "T1087": {
+      "instances": 3,
+      "malicious_units": 4,
+      "rules_only": {
+        "instances_detected": 3,
+        "units_flagged": 4,
+        "unit_recall": 1.0
+      },
+      "ml_only": {
+        "instances_detected": 3,
+        "units_flagged": 4,
+        "unit_recall": 1.0
+      },
+      "hybrid": {
+        "instances_detected": 3,
+        "units_flagged": 4,
+        "unit_recall": 1.0
+      }
+    },
+    "T1098": {
+      "instances": 3,
+      "malicious_units": 4,
+      "rules_only": {
+        "instances_detected": 3,
+        "units_flagged": 4,
+        "unit_recall": 1.0
+      },
+      "ml_only": {
+        "instances_detected": 3,
+        "units_flagged": 4,
+        "unit_recall": 1.0
+      },
+      "hybrid": {
+        "instances_detected": 3,
+        "units_flagged": 4,
+        "unit_recall": 1.0
+      }
+    },
+    "T1110": {
+      "instances": 5,
+      "malicious_units": 29,
+      "rules_only": {
+        "instances_detected": 5,
+        "units_flagged": 29,
+        "unit_recall": 1.0
+      },
+      "ml_only": {
+        "instances_detected": 4,
+        "units_flagged": 5,
+        "unit_recall": 0.1724
+      },
+      "hybrid": {
+        "instances_detected": 5,
+        "units_flagged": 29,
+        "unit_recall": 1.0
+      }
+    },
+    "T1567": {
+      "instances": 3,
+      "malicious_units": 5,
+      "rules_only": {
+        "instances_detected": 3,
+        "units_flagged": 5,
+        "unit_recall": 1.0
+      },
+      "ml_only": {
+        "instances_detected": 3,
+        "units_flagged": 5,
+        "unit_recall": 1.0
+      },
+      "hybrid": {
+        "instances_detected": 3,
+        "units_flagged": 5,
+        "unit_recall": 1.0
+      }
+    }
+  },
+  "per_group_instances_detected": {
+    "original": {
+      "instances": 13,
+      "rules_only": 13,
+      "ml_only": 10,
+      "hybrid": 13
+    }
+  },
+  "per_instance": {
+    "SCN-BRUTE-FORCE#1": {
+      "scenario_id": "SCN-BRUTE-FORCE",
+      "techniques": [
+        "T1110"
+      ],
+      "group": "original",
+      "start": "2025-03-10T11:20:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 90.0,
+          "rules": [
+            "R-T1110-001"
+          ],
+          "techniques": [
+            "T1110"
+          ]
+        },
+        "ml_only": {
+          "detected": true,
+          "latency_seconds": 600.0,
+          "rules": [
+            "ML-IFOREST-001"
+          ],
+          "techniques": []
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 90.0,
+          "rules": [
+            "R-T1110-001"
+          ],
+          "techniques": [
+            "T1110"
+          ]
+        }
+      }
+    },
+    "SCN-BRUTE-FORCE#2": {
+      "scenario_id": "SCN-BRUTE-FORCE",
+      "techniques": [
+        "T1110"
+      ],
+      "group": "original",
+      "start": "2025-03-12T14:05:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 120.0,
+          "rules": [
+            "R-T1110-001"
+          ],
+          "techniques": [
+            "T1110"
+          ]
+        },
+        "ml_only": {
+          "detected": true,
+          "latency_seconds": 600.0,
+          "rules": [
+            "ML-IFOREST-001"
+          ],
+          "techniques": []
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 120.0,
+          "rules": [
+            "R-T1110-001"
+          ],
+          "techniques": [
+            "T1110"
+          ]
+        }
+      }
+    },
+    "SCN-PASSWORD-SPRAY#1": {
+      "scenario_id": "SCN-PASSWORD-SPRAY",
+      "techniques": [
+        "T1110"
+      ],
+      "group": "original",
+      "start": "2025-03-10T15:40:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 216.0,
+          "rules": [
+            "R-T1110-001"
+          ],
+          "techniques": [
+            "T1110"
+          ]
+        },
+        "ml_only": {
+          "detected": true,
+          "latency_seconds": 300.0,
+          "rules": [
+            "ML-IFOREST-001"
+          ],
+          "techniques": []
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 216.0,
+          "rules": [
+            "R-T1110-001"
+          ],
+          "techniques": [
+            "T1110"
+          ]
+        }
+      }
+    },
+    "SCN-PASSWORD-SPRAY#2": {
+      "scenario_id": "SCN-PASSWORD-SPRAY",
+      "techniques": [
+        "T1110"
+      ],
+      "group": "original",
+      "start": "2025-03-12T03:30:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 236.0,
+          "rules": [
+            "R-T1110-001"
+          ],
+          "techniques": [
+            "T1110"
+          ]
+        },
+        "ml_only": {
+          "detected": false
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 236.0,
+          "rules": [
+            "R-T1110-001"
+          ],
+          "techniques": [
+            "T1110"
+          ]
+        }
+      }
+    },
+    "SCN-VALID-ACCOUNT#1": {
+      "scenario_id": "SCN-VALID-ACCOUNT",
+      "techniques": [
+        "T1078"
+      ],
+      "group": "original",
+      "start": "2025-03-11T03:10:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 0.0,
+          "rules": [
+            "R-T1078-001"
+          ],
+          "techniques": [
+            "T1078"
+          ]
+        },
+        "ml_only": {
+          "detected": false
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 0.0,
+          "rules": [
+            "R-T1078-001"
+          ],
+          "techniques": [
+            "T1078"
+          ]
+        }
+      }
+    },
+    "SCN-VALID-ACCOUNT#2": {
+      "scenario_id": "SCN-VALID-ACCOUNT",
+      "techniques": [
+        "T1078"
+      ],
+      "group": "original",
+      "start": "2025-03-12T04:20:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 0.0,
+          "rules": [
+            "R-T1078-001"
+          ],
+          "techniques": [
+            "T1078"
+          ]
+        },
+        "ml_only": {
+          "detected": false
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 0.0,
+          "rules": [
+            "R-T1078-001"
+          ],
+          "techniques": [
+            "T1078"
+          ]
+        }
+      }
+    },
+    "SCN-ACCOUNT-DISCOVERY#1": {
+      "scenario_id": "SCN-ACCOUNT-DISCOVERY",
+      "techniques": [
+        "T1087"
+      ],
+      "group": "original",
+      "start": "2025-03-10T13:30:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 78.0,
+          "rules": [
+            "R-T1087-001"
+          ],
+          "techniques": [
+            "T1087"
+          ]
+        },
+        "ml_only": {
+          "detected": true,
+          "latency_seconds": 900.0,
+          "rules": [
+            "ML-IFOREST-001"
+          ],
+          "techniques": []
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 78.0,
+          "rules": [
+            "R-T1087-001"
+          ],
+          "techniques": [
+            "T1087"
+          ]
+        }
+      }
+    },
+    "SCN-ACCOUNT-DISCOVERY#2": {
+      "scenario_id": "SCN-ACCOUNT-DISCOVERY",
+      "techniques": [
+        "T1087"
+      ],
+      "group": "original",
+      "start": "2025-03-12T10:15:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 70.0,
+          "rules": [
+            "R-T1087-001"
+          ],
+          "techniques": [
+            "T1087"
+          ]
+        },
+        "ml_only": {
+          "detected": true,
+          "latency_seconds": 900.0,
+          "rules": [
+            "ML-IFOREST-001"
+          ],
+          "techniques": []
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 70.0,
+          "rules": [
+            "R-T1087-001"
+          ],
+          "techniques": [
+            "T1087"
+          ]
+        }
+      }
+    },
+    "SCN-PRIVILEGE-ESCALATION#1": {
+      "scenario_id": "SCN-PRIVILEGE-ESCALATION",
+      "techniques": [
+        "T1098"
+      ],
+      "group": "original",
+      "start": "2025-03-11T16:20:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 0.0,
+          "rules": [
+            "R-T1098-001"
+          ],
+          "techniques": [
+            "T1098"
+          ]
+        },
+        "ml_only": {
+          "detected": true,
+          "latency_seconds": 600.0,
+          "rules": [
+            "ML-IFOREST-001"
+          ],
+          "techniques": []
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 0.0,
+          "rules": [
+            "R-T1098-001"
+          ],
+          "techniques": [
+            "T1098"
+          ]
+        }
+      }
+    },
+    "SCN-PRIVILEGE-ESCALATION#2": {
+      "scenario_id": "SCN-PRIVILEGE-ESCALATION",
+      "techniques": [
+        "T1098"
+      ],
+      "group": "original",
+      "start": "2025-03-12T13:40:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 0.0,
+          "rules": [
+            "R-T1098-001"
+          ],
+          "techniques": [
+            "T1098"
+          ]
+        },
+        "ml_only": {
+          "detected": true,
+          "latency_seconds": 300.0,
+          "rules": [
+            "ML-IFOREST-001"
+          ],
+          "techniques": []
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 0.0,
+          "rules": [
+            "R-T1098-001"
+          ],
+          "techniques": [
+            "T1098"
+          ]
+        }
+      }
+    },
+    "SCN-EXFIL-BULK-DOWNLOAD#1": {
+      "scenario_id": "SCN-EXFIL-BULK-DOWNLOAD",
+      "techniques": [
+        "T1567"
+      ],
+      "group": "original",
+      "start": "2025-03-11T12:10:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 200.0,
+          "rules": [
+            "R-T1567-001"
+          ],
+          "techniques": [
+            "T1567"
+          ]
+        },
+        "ml_only": {
+          "detected": true,
+          "latency_seconds": 300.0,
+          "rules": [
+            "ML-IFOREST-001"
+          ],
+          "techniques": []
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 200.0,
+          "rules": [
+            "R-T1567-001"
+          ],
+          "techniques": [
+            "T1567"
+          ]
+        }
+      }
+    },
+    "SCN-EXFIL-BULK-DOWNLOAD#2": {
+      "scenario_id": "SCN-EXFIL-BULK-DOWNLOAD",
+      "techniques": [
+        "T1567"
+      ],
+      "group": "original",
+      "start": "2025-03-10T17:30:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 180.0,
+          "rules": [
+            "R-T1567-001"
+          ],
+          "techniques": [
+            "T1567"
+          ]
+        },
+        "ml_only": {
+          "detected": true,
+          "latency_seconds": 900.0,
+          "rules": [
+            "ML-IFOREST-001"
+          ],
+          "techniques": []
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 180.0,
+          "rules": [
+            "R-T1567-001"
+          ],
+          "techniques": [
+            "T1567"
+          ]
+        }
+      }
+    },
+    "SCN-FULL-CHAIN#1": {
+      "scenario_id": "SCN-FULL-CHAIN",
+      "techniques": [
+        "T1110",
+        "T1078",
+        "T1087",
+        "T1098",
+        "T1567"
+      ],
+      "group": "original",
+      "start": "2025-03-11T02:00:00+00:00",
+      "configs": {
+        "rules_only": {
+          "detected": true,
+          "latency_seconds": 180.0,
+          "rules": [
+            "R-T1078-001",
+            "R-T1087-001",
+            "R-T1098-001",
+            "R-T1110-001",
+            "R-T1567-001"
+          ],
+          "techniques": [
+            "T1078",
+            "T1087",
+            "T1098",
+            "T1110",
+            "T1567"
+          ]
+        },
+        "ml_only": {
+          "detected": true,
+          "latency_seconds": 900.0,
+          "rules": [
+            "ML-IFOREST-001"
+          ],
+          "techniques": []
+        },
+        "hybrid": {
+          "detected": true,
+          "latency_seconds": 180.0,
+          "rules": [
+            "R-T1078-001",
+            "R-T1087-001",
+            "R-T1098-001",
+            "R-T1110-001",
+            "R-T1567-001"
+          ],
+          "techniques": [
+            "T1078",
+            "T1087",
+            "T1098",
+            "T1110",
+            "T1567"
+          ]
+        }
+      }
+    }
+  },
+  "calibration": {
+    "available": true,
+    "population": "all evaluation units (user, bucket), including units without any alert",
+    "n": 142,
+    "positives": 38,
+    "prevalence": 0.2676,
+    "brier_score": 0.0258,
+    "ece": 0.0614,
+    "bins": [
+      {
+        "bin": "[0.0, 0.1)",
+        "lo": 0.0,
+        "hi": 0.1,
+        "count": 85,
+        "mean_predicted": 0.0,
+        "observed_fraction": 0.0
+      },
+      {
+        "bin": "[0.1, 0.2)",
+        "lo": 0.1,
+        "hi": 0.2,
+        "count": 0,
+        "mean_predicted": null,
+        "observed_fraction": null
+      },
+      {
+        "bin": "[0.2, 0.3)",
+        "lo": 0.2,
+        "hi": 0.30000000000000004,
+        "count": 15,
+        "mean_predicted": 0.20999999999999996,
+        "observed_fraction": 0.0
+      },
+      {
+        "bin": "[0.3, 0.4)",
+        "lo": 0.30000000000000004,
+        "hi": 0.4,
+        "count": 0,
+        "mean_predicted": null,
+        "observed_fraction": null
+      },
+      {
+        "bin": "[0.4, 0.5)",
+        "lo": 0.4,
+        "hi": 0.5,
+        "count": 1,
+        "mean_predicted": 0.4,
+        "observed_fraction": 0.0
+      },
+      {
+        "bin": "[0.5, 0.6)",
+        "lo": 0.5,
+        "hi": 0.6000000000000001,
+        "count": 1,
+        "mean_predicted": 0.6,
+        "observed_fraction": 0.0
+      },
+      {
+        "bin": "[0.6, 0.7)",
+        "lo": 0.6000000000000001,
+        "hi": 0.7000000000000001,
+        "count": 11,
+        "mean_predicted": 0.697958041958042,
+        "observed_fraction": 0.9090909090909091
+      },
+      {
+        "bin": "[0.7, 0.8)",
+        "lo": 0.7000000000000001,
+        "hi": 0.8,
+        "count": 0,
+        "mean_predicted": null,
+        "observed_fraction": null
+      },
+      {
+        "bin": "[0.8, 0.9)",
+        "lo": 0.8,
+        "hi": 0.9,
+        "count": 25,
+        "mean_predicted": 0.8717230769230769,
+        "observed_fraction": 0.96
+      },
+      {
+        "bin": "[0.9, 1.0]",
+        "lo": 0.9,
+        "hi": 1.0,
+        "count": 4,
+        "mean_predicted": 0.9890579199999999,
+        "observed_fraction": 1.0
+      }
+    ],
+    "roc_auc": 0.9965,
+    "brier_skill_vs_prevalence": 0.8685,
+    "legacy_alerts_only_brier": 0.0727,
+    "legacy_alerts_only_n": 22,
+    "note": "Raw Threat Confidence is an uncalibrated heuristic. See the calibration experiment for calibrated results."
+  },
+  "limitations": [
+    "Synthetic, small and generated by the same authors as the detectors: results demonstrate the method, not real-world performance.",
+    "ML is trained on a synthetic benign baseline and is evaluated on the same simulated environment.",
+    "Unit-level metrics treat every (user, 15-minute) bucket as one sample; they are sensitive to bucket size.",
+    "ML latency includes waiting for the bucket to close; rule latency is the time the condition was first met.",
+    "rules_only counts every raw rule firing; contextual damping (authorised change, service profile, baseline) is applied by the hybrid Risk Score."
+  ],
+  "seed": 42,
+  "generated_at": "2026-12-04T20:41:58.404693+00:00",
+  "model": {
+    "algorithm": "IsolationForest",
+    "feature_set": "compact",
+    "n_features": 8,
+    "baseline_buckets": 195,
+    "alert_percentile_threshold": 0.99
+  },
+  "experiment": {
+    "ablation_seed_42_original": {
+      "A_baseline_reproduction (legacy ML, no service profiles)": {
+        "hybrid": {
+          "tp": 38,
+          "fp": 18,
+          "fn": 0,
+          "tn": 86,
+          "precision": 0.6786,
+          "recall": 1.0,
+          "f1": 0.8085,
+          "false_positive_rate": 0.1731,
+          "instances_detected": "13/13",
+          "alerts": 38,
+          "alerts_not_matching_attacks": 18
+        },
+        "ml_only": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 36,
+          "tn": 103,
+          "precision": 0.6667,
+          "recall": 0.0526,
+          "f1": 0.0976,
+          "false_positive_rate": 0.0096,
+          "instances_detected": "2/13"
+        },
+        "rules_only": {
+          "tp": 38,
+          "fp": 19,
+          "fn": 0,
+          "tn": 85,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "false_positive_rate": 0.1827,
+          "instances_detected": "13/13"
+        },
+        "brier_all_units": 0.0722,
+        "ece_all_units": 0.1353,
+        "brier_legacy_alerts_only": 0.2144
+      },
+      "B_plus_service_profiles (legacy ML)": {
+        "hybrid": {
+          "tp": 38,
+          "fp": 3,
+          "fn": 0,
+          "tn": 101,
+          "precision": 0.9268,
+          "recall": 1.0,
+          "f1": 0.962,
+          "false_positive_rate": 0.0288,
+          "instances_detected": "13/13",
+          "alerts": 23,
+          "alerts_not_matching_attacks": 3
+        },
+        "ml_only": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 36,
+          "tn": 103,
+          "precision": 0.6667,
+          "recall": 0.0526,
+          "f1": 0.0976,
+          "false_positive_rate": 0.0096,
+          "instances_detected": "2/13"
+        },
+        "rules_only": {
+          "tp": 38,
+          "fp": 19,
+          "fn": 0,
+          "tn": 85,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "false_positive_rate": 0.1827,
+          "instances_detected": "13/13"
+        },
+        "brier_all_units": 0.0389,
+        "ece_all_units": 0.0941,
+        "brier_legacy_alerts_only": 0.1194
+      },
+      "C_plus_new_ML (compact) = this version": {
+        "hybrid": {
+          "tp": 38,
+          "fp": 2,
+          "fn": 0,
+          "tn": 102,
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1": 0.9744,
+          "false_positive_rate": 0.0192,
+          "instances_detected": "13/13",
+          "alerts": 22,
+          "alerts_not_matching_attacks": 2
+        },
+        "ml_only": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 26,
+          "tn": 103,
+          "precision": 0.9231,
+          "recall": 0.3158,
+          "f1": 0.4706,
+          "false_positive_rate": 0.0096,
+          "instances_detected": "10/13"
+        },
+        "rules_only": {
+          "tp": 38,
+          "fp": 19,
+          "fn": 0,
+          "tn": 85,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "false_positive_rate": 0.1827,
+          "instances_detected": "13/13"
+        },
+        "brier_all_units": 0.0258,
+        "ece_all_units": 0.0614,
+        "brier_legacy_alerts_only": 0.0727
+      }
+    },
+    "extended_scenarios_seed_42": {
+      "report": {
+        "units": {
+          "total": 170,
+          "malicious": 65,
+          "benign": 105
+        },
+        "instances": 22,
+        "bucket_minutes": 15,
+        "thresholds": {
+          "ml_alert_threshold": 0.99,
+          "hybrid_risk_threshold": 45.0
+        },
+        "configurations": {
+          "rules_only": {
+            "available": true,
+            "unit_metrics": {
+              "tp": 43,
+              "fp": 19,
+              "fn": 22,
+              "tn": 86,
+              "precision": 0.6935,
+              "recall": 0.6615,
+              "f1": 0.6772,
+              "false_positive_rate": 0.181
+            },
+            "alerts": 44,
+            "alerts_matching_attacks": 25,
+            "alerts_not_matching_attacks": 19,
+            "instances_detected": "18/22",
+            "instance_recall": 0.8182,
+            "detection_latency_seconds": {
+              "mean": 99.6,
+              "median": 84.0
+            }
+          },
+          "ml_only": {
+            "available": true,
+            "unit_metrics": {
+              "tp": 15,
+              "fp": 1,
+              "fn": 50,
+              "tn": 104,
+              "precision": 0.9375,
+              "recall": 0.2308,
+              "f1": 0.3704,
+              "false_positive_rate": 0.0095
+            },
+            "alerts": 16,
+            "alerts_matching_attacks": 15,
+            "alerts_not_matching_attacks": 1,
+            "instances_detected": "13/22",
+            "instance_recall": 0.5909,
+            "detection_latency_seconds": {
+              "mean": 600.0,
+              "median": 600.0
+            }
+          },
+          "hybrid": {
+            "available": true,
+            "unit_metrics": {
+              "tp": 43,
+              "fp": 2,
+              "fn": 22,
+              "tn": 103,
+              "precision": 0.9556,
+              "recall": 0.6615,
+              "f1": 0.7818,
+              "false_positive_rate": 0.019
+            },
+            "alerts": 27,
+            "alerts_matching_attacks": 25,
+            "alerts_not_matching_attacks": 2,
+            "instances_detected": "18/22",
+            "instance_recall": 0.8182,
+            "detection_latency_seconds": {
+              "mean": 99.6,
+              "median": 84.0
+            }
+          }
+        },
+        "per_technique_instances_detected": {
+          "T1110": {
+            "instances": 5,
+            "rules_only": 5,
+            "ml_only": 4,
+            "hybrid": 5
+          },
+          "T1078": {
+            "instances": 4,
+            "rules_only": 3,
+            "ml_only": 1,
+            "hybrid": 3
+          },
+          "T1087": {
+            "instances": 7,
+            "rules_only": 5,
+            "ml_only": 4,
+            "hybrid": 5
+          },
+          "T1098": {
+            "instances": 5,
+            "rules_only": 5,
+            "ml_only": 4,
+            "hybrid": 5
+          },
+          "T1567": {
+            "instances": 5,
+            "rules_only": 4,
+            "ml_only": 4,
+            "hybrid": 4
+          }
+        },
+        "per_technique": {
+          "T1078": {
+            "instances": 4,
+            "malicious_units": 5,
+            "rules_only": {
+              "instances_detected": 3,
+              "units_flagged": 4,
+              "unit_recall": 0.8
+            },
+            "ml_only": {
+              "instances_detected": 1,
+              "units_flagged": 2,
+              "unit_recall": 0.4
+            },
+            "hybrid": {
+              "instances_detected": 3,
+              "units_flagged": 4,
+              "unit_recall": 0.8
+            }
+          },
+          "T1087": {
+            "instances": 7,
+            "malicious_units": 15,
+            "rules_only": {
+              "instances_detected": 5,
+              "units_flagged": 6,
+              "unit_recall": 0.4
+            },
+            "ml_only": {
+              "instances_detected": 4,
+              "units_flagged": 5,
+              "unit_recall": 0.3333
+            },
+            "hybrid": {
+              "instances_detected": 5,
+              "units_flagged": 6,
+              "unit_recall": 0.4
+            }
+          },
+          "T1098": {
+            "instances": 5,
+            "malicious_units": 6,
+            "rules_only": {
+              "instances_detected": 5,
+              "units_flagged": 6,
+              "unit_recall": 1.0
+            },
+            "ml_only": {
+              "instances_detected": 4,
+              "units_flagged": 5,
+              "unit_recall": 0.8333
+            },
+            "hybrid": {
+              "instances_detected": 5,
+              "units_flagged": 6,
+              "unit_recall": 1.0
+            }
+          },
+          "T1110": {
+            "instances": 5,
+            "malicious_units": 29,
+            "rules_only": {
+              "instances_detected": 5,
+              "units_flagged": 29,
+              "unit_recall": 1.0
+            },
+            "ml_only": {
+              "instances_detected": 4,
+              "units_flagged": 5,
+              "unit_recall": 0.1724
+            },
+            "hybrid": {
+              "instances_detected": 5,
+              "units_flagged": 29,
+              "unit_recall": 1.0
+            }
+          },
+          "T1567": {
+            "instances": 5,
+            "malicious_units": 18,
+            "rules_only": {
+              "instances_detected": 4,
+              "units_flagged": 6,
+              "unit_recall": 0.3333
+            },
+            "ml_only": {
+              "instances_detected": 4,
+              "units_flagged": 6,
+              "unit_recall": 0.3333
+            },
+            "hybrid": {
+              "instances_detected": 4,
+              "units_flagged": 6,
+              "unit_recall": 0.3333
+            }
+          }
+        },
+        "per_group_instances_detected": {
+          "original": {
+            "instances": 13,
+            "rules_only": 13,
+            "ml_only": 10,
+            "hybrid": 13
+          },
+          "extended": {
+            "instances": 9,
+            "rules_only": 5,
+            "ml_only": 3,
+            "hybrid": 5
+          }
+        },
+        "per_instance": {
+          "SCN-BRUTE-FORCE#1": {
+            "scenario_id": "SCN-BRUTE-FORCE",
+            "techniques": [
+              "T1110"
+            ],
+            "group": "original",
+            "start": "2025-03-10T11:20:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 90.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 600.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 90.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              }
+            }
+          },
+          "SCN-BRUTE-FORCE#2": {
+            "scenario_id": "SCN-BRUTE-FORCE",
+            "techniques": [
+              "T1110"
+            ],
+            "group": "original",
+            "start": "2025-03-12T14:05:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 120.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 600.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 120.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              }
+            }
+          },
+          "SCN-PASSWORD-SPRAY#1": {
+            "scenario_id": "SCN-PASSWORD-SPRAY",
+            "techniques": [
+              "T1110"
+            ],
+            "group": "original",
+            "start": "2025-03-10T15:40:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 216.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 300.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 216.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              }
+            }
+          },
+          "SCN-PASSWORD-SPRAY#2": {
+            "scenario_id": "SCN-PASSWORD-SPRAY",
+            "techniques": [
+              "T1110"
+            ],
+            "group": "original",
+            "start": "2025-03-12T03:30:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 236.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 236.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              }
+            }
+          },
+          "SCN-VALID-ACCOUNT#1": {
+            "scenario_id": "SCN-VALID-ACCOUNT",
+            "techniques": [
+              "T1078"
+            ],
+            "group": "original",
+            "start": "2025-03-11T03:10:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1078-001"
+                ],
+                "techniques": [
+                  "T1078"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1078-001"
+                ],
+                "techniques": [
+                  "T1078"
+                ]
+              }
+            }
+          },
+          "SCN-VALID-ACCOUNT#2": {
+            "scenario_id": "SCN-VALID-ACCOUNT",
+            "techniques": [
+              "T1078"
+            ],
+            "group": "original",
+            "start": "2025-03-12T04:20:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1078-001"
+                ],
+                "techniques": [
+                  "T1078"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1078-001"
+                ],
+                "techniques": [
+                  "T1078"
+                ]
+              }
+            }
+          },
+          "SCN-ACCOUNT-DISCOVERY#1": {
+            "scenario_id": "SCN-ACCOUNT-DISCOVERY",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "original",
+            "start": "2025-03-10T13:30:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 78.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 900.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 78.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              }
+            }
+          },
+          "SCN-ACCOUNT-DISCOVERY#2": {
+            "scenario_id": "SCN-ACCOUNT-DISCOVERY",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "original",
+            "start": "2025-03-12T10:15:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 70.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 900.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 70.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              }
+            }
+          },
+          "SCN-PRIVILEGE-ESCALATION#1": {
+            "scenario_id": "SCN-PRIVILEGE-ESCALATION",
+            "techniques": [
+              "T1098"
+            ],
+            "group": "original",
+            "start": "2025-03-11T16:20:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 600.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              }
+            }
+          },
+          "SCN-PRIVILEGE-ESCALATION#2": {
+            "scenario_id": "SCN-PRIVILEGE-ESCALATION",
+            "techniques": [
+              "T1098"
+            ],
+            "group": "original",
+            "start": "2025-03-12T13:40:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 300.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              }
+            }
+          },
+          "SCN-EXFIL-BULK-DOWNLOAD#1": {
+            "scenario_id": "SCN-EXFIL-BULK-DOWNLOAD",
+            "techniques": [
+              "T1567"
+            ],
+            "group": "original",
+            "start": "2025-03-11T12:10:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 200.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 300.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 200.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              }
+            }
+          },
+          "SCN-EXFIL-BULK-DOWNLOAD#2": {
+            "scenario_id": "SCN-EXFIL-BULK-DOWNLOAD",
+            "techniques": [
+              "T1567"
+            ],
+            "group": "original",
+            "start": "2025-03-10T17:30:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 180.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 900.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 180.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              }
+            }
+          },
+          "SCN-FULL-CHAIN#1": {
+            "scenario_id": "SCN-FULL-CHAIN",
+            "techniques": [
+              "T1110",
+              "T1078",
+              "T1087",
+              "T1098",
+              "T1567"
+            ],
+            "group": "original",
+            "start": "2025-03-11T02:00:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 180.0,
+                "rules": [
+                  "R-T1078-001",
+                  "R-T1087-001",
+                  "R-T1098-001",
+                  "R-T1110-001",
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1078",
+                  "T1087",
+                  "T1098",
+                  "T1110",
+                  "T1567"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 900.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 180.0,
+                "rules": [
+                  "R-T1078-001",
+                  "R-T1087-001",
+                  "R-T1098-001",
+                  "R-T1110-001",
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1078",
+                  "T1087",
+                  "T1098",
+                  "T1110",
+                  "T1567"
+                ]
+              }
+            }
+          },
+          "SCN-SVC-ETL-COMPROMISE#1": {
+            "scenario_id": "SCN-SVC-ETL-COMPROMISE",
+            "techniques": [
+              "T1567"
+            ],
+            "group": "extended",
+            "start": "2025-03-11T14:20:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 218.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 600.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 218.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              }
+            }
+          },
+          "SCN-SVC-INVENTORY-COMPROMISE#1": {
+            "scenario_id": "SCN-SVC-INVENTORY-COMPROMISE",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "extended",
+            "start": "2025-03-11T15:10:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 50.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 300.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 50.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              }
+            }
+          },
+          "SCN-SVC-INVENTORY-COMPROMISE#2": {
+            "scenario_id": "SCN-SVC-INVENTORY-COMPROMISE",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "extended",
+            "start": "2025-03-12T10:40:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 35.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 35.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              }
+            }
+          },
+          "SCN-SVC-INVENTORY-PERSISTENCE#1": {
+            "scenario_id": "SCN-SVC-INVENTORY-PERSISTENCE",
+            "techniques": [
+              "T1098"
+            ],
+            "group": "extended",
+            "start": "2025-03-12T16:20:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 600.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              }
+            }
+          },
+          "SCN-STEALTH-SINGLE-ACTION-IAM#1": {
+            "scenario_id": "SCN-STEALTH-SINGLE-ACTION-IAM",
+            "techniques": [
+              "T1098"
+            ],
+            "group": "extended",
+            "start": "2025-03-10T14:10:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 120.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 120.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              }
+            }
+          },
+          "SCN-STEALTH-SINGLE-ACTION-DISCOVERY#1": {
+            "scenario_id": "SCN-STEALTH-SINGLE-ACTION-DISCOVERY",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "extended",
+            "start": "2025-03-11T11:30:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": false
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": false
+              }
+            }
+          },
+          "SCN-STEALTH-SLOW-DISCOVERY#1": {
+            "scenario_id": "SCN-STEALTH-SLOW-DISCOVERY",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "extended",
+            "start": "2025-03-12T13:00:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": false
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": false
+              }
+            }
+          },
+          "SCN-STEALTH-SLOW-EXFIL#1": {
+            "scenario_id": "SCN-STEALTH-SLOW-EXFIL",
+            "techniques": [
+              "T1567"
+            ],
+            "group": "extended",
+            "start": "2025-03-12T08:30:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": false
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": false
+              }
+            }
+          },
+          "SCN-STEALTH-NEW-ORIGIN#1": {
+            "scenario_id": "SCN-STEALTH-NEW-ORIGIN",
+            "techniques": [
+              "T1078"
+            ],
+            "group": "extended",
+            "start": "2025-03-11T10:05:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": false
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": false
+              }
+            }
+          }
+        },
+        "calibration": {
+          "available": true,
+          "population": "all evaluation units (user, bucket), including units without any alert",
+          "n": 170,
+          "positives": 65,
+          "prevalence": 0.3824,
+          "brier_score": 0.1517,
+          "ece": 0.1841,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1)",
+              "lo": 0.0,
+              "hi": 0.1,
+              "count": 108,
+              "mean_predicted": 0.0,
+              "observed_fraction": 0.2037037037037037
+            },
+            {
+              "bin": "[0.1, 0.2)",
+              "lo": 0.1,
+              "hi": 0.2,
+              "count": 0,
+              "mean_predicted": null,
+              "observed_fraction": null
+            },
+            {
+              "bin": "[0.2, 0.3)",
+              "lo": 0.2,
+              "hi": 0.30000000000000004,
+              "count": 15,
+              "mean_predicted": 0.20999999999999996,
+              "observed_fraction": 0.0
+            },
+            {
+              "bin": "[0.3, 0.4)",
+              "lo": 0.30000000000000004,
+              "hi": 0.4,
+              "count": 0,
+              "mean_predicted": null,
+              "observed_fraction": null
+            },
+            {
+              "bin": "[0.4, 0.5)",
+              "lo": 0.4,
+              "hi": 0.5,
+              "count": 1,
+              "mean_predicted": 0.4,
+              "observed_fraction": 0.0
+            },
+            {
+              "bin": "[0.5, 0.6)",
+              "lo": 0.5,
+              "hi": 0.6000000000000001,
+              "count": 1,
+              "mean_predicted": 0.6,
+              "observed_fraction": 0.0
+            },
+            {
+              "bin": "[0.6, 0.7)",
+              "lo": 0.6000000000000001,
+              "hi": 0.7000000000000001,
+              "count": 12,
+              "mean_predicted": 0.6981282051282052,
+              "observed_fraction": 0.9166666666666666
+            },
+            {
+              "bin": "[0.7, 0.8)",
+              "lo": 0.7000000000000001,
+              "hi": 0.8,
+              "count": 0,
+              "mean_predicted": null,
+              "observed_fraction": null
+            },
+            {
+              "bin": "[0.8, 0.9)",
+              "lo": 0.8,
+              "hi": 0.9,
+              "count": 26,
+              "mean_predicted": 0.8689644970414202,
+              "observed_fraction": 0.9615384615384616
+            },
+            {
+              "bin": "[0.9, 1.0]",
+              "lo": 0.9,
+              "hi": 1.0,
+              "count": 7,
+              "mean_predicted": 0.9828902399999999,
+              "observed_fraction": 1.0
+            }
+          ],
+          "roc_auc": 0.7978,
+          "brier_skill_vs_prevalence": 0.3576,
+          "legacy_alerts_only_brier": 0.0641,
+          "legacy_alerts_only_n": 27,
+          "note": "Raw Threat Confidence is an uncalibrated heuristic. See the calibration experiment for calibrated results."
+        },
+        "limitations": [
+          "Synthetic, small and generated by the same authors as the detectors: results demonstrate the method, not real-world performance.",
+          "ML is trained on a synthetic benign baseline and is evaluated on the same simulated environment.",
+          "Unit-level metrics treat every (user, 15-minute) bucket as one sample; they are sensitive to bucket size.",
+          "ML latency includes waiting for the bucket to close; rule latency is the time the condition was first met.",
+          "rules_only counts every raw rule firing; contextual damping (authorised change, service profile, baseline) is applied by the hybrid Risk Score."
+        ]
+      },
+      "legacy_ml_report": {
+        "units": {
+          "total": 170,
+          "malicious": 65,
+          "benign": 105
+        },
+        "instances": 22,
+        "bucket_minutes": 15,
+        "thresholds": {
+          "ml_alert_threshold": 0.99,
+          "hybrid_risk_threshold": 45.0
+        },
+        "configurations": {
+          "rules_only": {
+            "available": true,
+            "unit_metrics": {
+              "tp": 43,
+              "fp": 19,
+              "fn": 22,
+              "tn": 86,
+              "precision": 0.6935,
+              "recall": 0.6615,
+              "f1": 0.6772,
+              "false_positive_rate": 0.181
+            },
+            "alerts": 44,
+            "alerts_matching_attacks": 25,
+            "alerts_not_matching_attacks": 19,
+            "instances_detected": "18/22",
+            "instance_recall": 0.8182,
+            "detection_latency_seconds": {
+              "mean": 99.6,
+              "median": 84.0
+            }
+          },
+          "ml_only": {
+            "available": true,
+            "unit_metrics": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 63,
+              "tn": 104,
+              "precision": 0.6667,
+              "recall": 0.0308,
+              "f1": 0.0588,
+              "false_positive_rate": 0.0095
+            },
+            "alerts": 3,
+            "alerts_matching_attacks": 2,
+            "alerts_not_matching_attacks": 1,
+            "instances_detected": "2/22",
+            "instance_recall": 0.0909,
+            "detection_latency_seconds": {
+              "mean": 750.0,
+              "median": 750.0
+            }
+          },
+          "hybrid": {
+            "available": true,
+            "unit_metrics": {
+              "tp": 43,
+              "fp": 3,
+              "fn": 22,
+              "tn": 102,
+              "precision": 0.9348,
+              "recall": 0.6615,
+              "f1": 0.7748,
+              "false_positive_rate": 0.0286
+            },
+            "alerts": 28,
+            "alerts_matching_attacks": 25,
+            "alerts_not_matching_attacks": 3,
+            "instances_detected": "18/22",
+            "instance_recall": 0.8182,
+            "detection_latency_seconds": {
+              "mean": 99.6,
+              "median": 84.0
+            }
+          }
+        },
+        "per_technique_instances_detected": {
+          "T1110": {
+            "instances": 5,
+            "rules_only": 5,
+            "ml_only": 2,
+            "hybrid": 5
+          },
+          "T1078": {
+            "instances": 4,
+            "rules_only": 3,
+            "ml_only": 1,
+            "hybrid": 3
+          },
+          "T1087": {
+            "instances": 7,
+            "rules_only": 5,
+            "ml_only": 1,
+            "hybrid": 5
+          },
+          "T1098": {
+            "instances": 5,
+            "rules_only": 5,
+            "ml_only": 1,
+            "hybrid": 5
+          },
+          "T1567": {
+            "instances": 5,
+            "rules_only": 4,
+            "ml_only": 1,
+            "hybrid": 4
+          }
+        },
+        "per_technique": {
+          "T1078": {
+            "instances": 4,
+            "malicious_units": 5,
+            "rules_only": {
+              "instances_detected": 3,
+              "units_flagged": 4,
+              "unit_recall": 0.8
+            },
+            "ml_only": {
+              "instances_detected": 1,
+              "units_flagged": 1,
+              "unit_recall": 0.2
+            },
+            "hybrid": {
+              "instances_detected": 3,
+              "units_flagged": 4,
+              "unit_recall": 0.8
+            }
+          },
+          "T1087": {
+            "instances": 7,
+            "malicious_units": 15,
+            "rules_only": {
+              "instances_detected": 5,
+              "units_flagged": 6,
+              "unit_recall": 0.4
+            },
+            "ml_only": {
+              "instances_detected": 1,
+              "units_flagged": 1,
+              "unit_recall": 0.0667
+            },
+            "hybrid": {
+              "instances_detected": 5,
+              "units_flagged": 6,
+              "unit_recall": 0.4
+            }
+          },
+          "T1098": {
+            "instances": 5,
+            "malicious_units": 6,
+            "rules_only": {
+              "instances_detected": 5,
+              "units_flagged": 6,
+              "unit_recall": 1.0
+            },
+            "ml_only": {
+              "instances_detected": 1,
+              "units_flagged": 1,
+              "unit_recall": 0.1667
+            },
+            "hybrid": {
+              "instances_detected": 5,
+              "units_flagged": 6,
+              "unit_recall": 1.0
+            }
+          },
+          "T1110": {
+            "instances": 5,
+            "malicious_units": 29,
+            "rules_only": {
+              "instances_detected": 5,
+              "units_flagged": 29,
+              "unit_recall": 1.0
+            },
+            "ml_only": {
+              "instances_detected": 2,
+              "units_flagged": 2,
+              "unit_recall": 0.069
+            },
+            "hybrid": {
+              "instances_detected": 5,
+              "units_flagged": 29,
+              "unit_recall": 1.0
+            }
+          },
+          "T1567": {
+            "instances": 5,
+            "malicious_units": 18,
+            "rules_only": {
+              "instances_detected": 4,
+              "units_flagged": 6,
+              "unit_recall": 0.3333
+            },
+            "ml_only": {
+              "instances_detected": 1,
+              "units_flagged": 1,
+              "unit_recall": 0.0556
+            },
+            "hybrid": {
+              "instances_detected": 4,
+              "units_flagged": 6,
+              "unit_recall": 0.3333
+            }
+          }
+        },
+        "per_group_instances_detected": {
+          "original": {
+            "instances": 13,
+            "rules_only": 13,
+            "ml_only": 2,
+            "hybrid": 13
+          },
+          "extended": {
+            "instances": 9,
+            "rules_only": 5,
+            "ml_only": 0,
+            "hybrid": 5
+          }
+        },
+        "per_instance": {
+          "SCN-BRUTE-FORCE#1": {
+            "scenario_id": "SCN-BRUTE-FORCE",
+            "techniques": [
+              "T1110"
+            ],
+            "group": "original",
+            "start": "2025-03-10T11:20:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 90.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 90.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              }
+            }
+          },
+          "SCN-BRUTE-FORCE#2": {
+            "scenario_id": "SCN-BRUTE-FORCE",
+            "techniques": [
+              "T1110"
+            ],
+            "group": "original",
+            "start": "2025-03-12T14:05:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 120.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 600.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 120.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              }
+            }
+          },
+          "SCN-PASSWORD-SPRAY#1": {
+            "scenario_id": "SCN-PASSWORD-SPRAY",
+            "techniques": [
+              "T1110"
+            ],
+            "group": "original",
+            "start": "2025-03-10T15:40:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 216.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 216.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              }
+            }
+          },
+          "SCN-PASSWORD-SPRAY#2": {
+            "scenario_id": "SCN-PASSWORD-SPRAY",
+            "techniques": [
+              "T1110"
+            ],
+            "group": "original",
+            "start": "2025-03-12T03:30:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 236.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 236.0,
+                "rules": [
+                  "R-T1110-001"
+                ],
+                "techniques": [
+                  "T1110"
+                ]
+              }
+            }
+          },
+          "SCN-VALID-ACCOUNT#1": {
+            "scenario_id": "SCN-VALID-ACCOUNT",
+            "techniques": [
+              "T1078"
+            ],
+            "group": "original",
+            "start": "2025-03-11T03:10:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1078-001"
+                ],
+                "techniques": [
+                  "T1078"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1078-001"
+                ],
+                "techniques": [
+                  "T1078"
+                ]
+              }
+            }
+          },
+          "SCN-VALID-ACCOUNT#2": {
+            "scenario_id": "SCN-VALID-ACCOUNT",
+            "techniques": [
+              "T1078"
+            ],
+            "group": "original",
+            "start": "2025-03-12T04:20:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1078-001"
+                ],
+                "techniques": [
+                  "T1078"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1078-001"
+                ],
+                "techniques": [
+                  "T1078"
+                ]
+              }
+            }
+          },
+          "SCN-ACCOUNT-DISCOVERY#1": {
+            "scenario_id": "SCN-ACCOUNT-DISCOVERY",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "original",
+            "start": "2025-03-10T13:30:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 78.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 78.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              }
+            }
+          },
+          "SCN-ACCOUNT-DISCOVERY#2": {
+            "scenario_id": "SCN-ACCOUNT-DISCOVERY",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "original",
+            "start": "2025-03-12T10:15:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 70.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 70.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              }
+            }
+          },
+          "SCN-PRIVILEGE-ESCALATION#1": {
+            "scenario_id": "SCN-PRIVILEGE-ESCALATION",
+            "techniques": [
+              "T1098"
+            ],
+            "group": "original",
+            "start": "2025-03-11T16:20:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              }
+            }
+          },
+          "SCN-PRIVILEGE-ESCALATION#2": {
+            "scenario_id": "SCN-PRIVILEGE-ESCALATION",
+            "techniques": [
+              "T1098"
+            ],
+            "group": "original",
+            "start": "2025-03-12T13:40:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              }
+            }
+          },
+          "SCN-EXFIL-BULK-DOWNLOAD#1": {
+            "scenario_id": "SCN-EXFIL-BULK-DOWNLOAD",
+            "techniques": [
+              "T1567"
+            ],
+            "group": "original",
+            "start": "2025-03-11T12:10:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 200.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 200.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              }
+            }
+          },
+          "SCN-EXFIL-BULK-DOWNLOAD#2": {
+            "scenario_id": "SCN-EXFIL-BULK-DOWNLOAD",
+            "techniques": [
+              "T1567"
+            ],
+            "group": "original",
+            "start": "2025-03-10T17:30:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 180.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 180.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              }
+            }
+          },
+          "SCN-FULL-CHAIN#1": {
+            "scenario_id": "SCN-FULL-CHAIN",
+            "techniques": [
+              "T1110",
+              "T1078",
+              "T1087",
+              "T1098",
+              "T1567"
+            ],
+            "group": "original",
+            "start": "2025-03-11T02:00:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 180.0,
+                "rules": [
+                  "R-T1078-001",
+                  "R-T1087-001",
+                  "R-T1098-001",
+                  "R-T1110-001",
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1078",
+                  "T1087",
+                  "T1098",
+                  "T1110",
+                  "T1567"
+                ]
+              },
+              "ml_only": {
+                "detected": true,
+                "latency_seconds": 900.0,
+                "rules": [
+                  "ML-IFOREST-001"
+                ],
+                "techniques": []
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 180.0,
+                "rules": [
+                  "R-T1078-001",
+                  "R-T1087-001",
+                  "R-T1098-001",
+                  "R-T1110-001",
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1078",
+                  "T1087",
+                  "T1098",
+                  "T1110",
+                  "T1567"
+                ]
+              }
+            }
+          },
+          "SCN-SVC-ETL-COMPROMISE#1": {
+            "scenario_id": "SCN-SVC-ETL-COMPROMISE",
+            "techniques": [
+              "T1567"
+            ],
+            "group": "extended",
+            "start": "2025-03-11T14:20:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 218.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 218.0,
+                "rules": [
+                  "R-T1567-001"
+                ],
+                "techniques": [
+                  "T1567"
+                ]
+              }
+            }
+          },
+          "SCN-SVC-INVENTORY-COMPROMISE#1": {
+            "scenario_id": "SCN-SVC-INVENTORY-COMPROMISE",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "extended",
+            "start": "2025-03-11T15:10:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 50.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 50.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              }
+            }
+          },
+          "SCN-SVC-INVENTORY-COMPROMISE#2": {
+            "scenario_id": "SCN-SVC-INVENTORY-COMPROMISE",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "extended",
+            "start": "2025-03-12T10:40:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 35.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 35.0,
+                "rules": [
+                  "R-T1087-001"
+                ],
+                "techniques": [
+                  "T1087"
+                ]
+              }
+            }
+          },
+          "SCN-SVC-INVENTORY-PERSISTENCE#1": {
+            "scenario_id": "SCN-SVC-INVENTORY-PERSISTENCE",
+            "techniques": [
+              "T1098"
+            ],
+            "group": "extended",
+            "start": "2025-03-12T16:20:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 0.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              }
+            }
+          },
+          "SCN-STEALTH-SINGLE-ACTION-IAM#1": {
+            "scenario_id": "SCN-STEALTH-SINGLE-ACTION-IAM",
+            "techniques": [
+              "T1098"
+            ],
+            "group": "extended",
+            "start": "2025-03-10T14:10:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": true,
+                "latency_seconds": 120.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": true,
+                "latency_seconds": 120.0,
+                "rules": [
+                  "R-T1098-001"
+                ],
+                "techniques": [
+                  "T1098"
+                ]
+              }
+            }
+          },
+          "SCN-STEALTH-SINGLE-ACTION-DISCOVERY#1": {
+            "scenario_id": "SCN-STEALTH-SINGLE-ACTION-DISCOVERY",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "extended",
+            "start": "2025-03-11T11:30:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": false
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": false
+              }
+            }
+          },
+          "SCN-STEALTH-SLOW-DISCOVERY#1": {
+            "scenario_id": "SCN-STEALTH-SLOW-DISCOVERY",
+            "techniques": [
+              "T1087"
+            ],
+            "group": "extended",
+            "start": "2025-03-12T13:00:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": false
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": false
+              }
+            }
+          },
+          "SCN-STEALTH-SLOW-EXFIL#1": {
+            "scenario_id": "SCN-STEALTH-SLOW-EXFIL",
+            "techniques": [
+              "T1567"
+            ],
+            "group": "extended",
+            "start": "2025-03-12T08:30:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": false
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": false
+              }
+            }
+          },
+          "SCN-STEALTH-NEW-ORIGIN#1": {
+            "scenario_id": "SCN-STEALTH-NEW-ORIGIN",
+            "techniques": [
+              "T1078"
+            ],
+            "group": "extended",
+            "start": "2025-03-11T10:05:00+00:00",
+            "configs": {
+              "rules_only": {
+                "detected": false
+              },
+              "ml_only": {
+                "detected": false
+              },
+              "hybrid": {
+                "detected": false
+              }
+            }
+          }
+        },
+        "calibration": {
+          "available": true,
+          "population": "all evaluation units (user, bucket), including units without any alert",
+          "n": 170,
+          "positives": 65,
+          "prevalence": 0.3824,
+          "brier_score": 0.1627,
+          "ece": 0.2097,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1)",
+              "lo": 0.0,
+              "hi": 0.1,
+              "count": 107,
+              "mean_predicted": 0.0,
+              "observed_fraction": 0.205607476635514
+            },
+            {
+              "bin": "[0.1, 0.2)",
+              "lo": 0.1,
+              "hi": 0.2,
+              "count": 1,
+              "mean_predicted": 0.19999999999999996,
+              "observed_fraction": 0.0
+            },
+            {
+              "bin": "[0.2, 0.3)",
+              "lo": 0.2,
+              "hi": 0.30000000000000004,
+              "count": 15,
+              "mean_predicted": 0.20999999999999996,
+              "observed_fraction": 0.0
+            },
+            {
+              "bin": "[0.3, 0.4)",
+              "lo": 0.30000000000000004,
+              "hi": 0.4,
+              "count": 0,
+              "mean_predicted": null,
+              "observed_fraction": null
+            },
+            {
+              "bin": "[0.4, 0.5)",
+              "lo": 0.4,
+              "hi": 0.5,
+              "count": 1,
+              "mean_predicted": 0.4,
+              "observed_fraction": 0.0
+            },
+            {
+              "bin": "[0.5, 0.6)",
+              "lo": 0.5,
+              "hi": 0.6000000000000001,
+              "count": 5,
+              "mean_predicted": 0.5993846153846154,
+              "observed_fraction": 0.6
+            },
+            {
+              "bin": "[0.6, 0.7)",
+              "lo": 0.6000000000000001,
+              "hi": 0.7000000000000001,
+              "count": 31,
+              "mean_predicted": 0.6999999999999997,
+              "observed_fraction": 1.0
+            },
+            {
+              "bin": "[0.7, 0.8)",
+              "lo": 0.7000000000000001,
+              "hi": 0.8,
+              "count": 0,
+              "mean_predicted": null,
+              "observed_fraction": null
+            },
+            {
+              "bin": "[0.8, 0.9)",
+              "lo": 0.8,
+              "hi": 0.9,
+              "count": 4,
+              "mean_predicted": 0.8471923076923076,
+              "observed_fraction": 0.75
+            },
+            {
+              "bin": "[0.9, 1.0]",
+              "lo": 0.9,
+              "hi": 1.0,
+              "count": 6,
+              "mean_predicted": 0.96456928,
+              "observed_fraction": 1.0
+            }
+          ],
+          "roc_auc": 0.793,
+          "brier_skill_vs_prevalence": 0.311,
+          "legacy_alerts_only_brier": 0.1032,
+          "legacy_alerts_only_n": 28,
+          "note": "Raw Threat Confidence is an uncalibrated heuristic. See the calibration experiment for calibrated results."
+        },
+        "limitations": [
+          "Synthetic, small and generated by the same authors as the detectors: results demonstrate the method, not real-world performance.",
+          "ML is trained on a synthetic benign baseline and is evaluated on the same simulated environment.",
+          "Unit-level metrics treat every (user, 15-minute) bucket as one sample; they are sensitive to bucket size.",
+          "ML latency includes waiting for the bucket to close; rule latency is the time the condition was first met.",
+          "rules_only counts every raw rule firing; contextual damping (authorised change, service profile, baseline) is applied by the hybrid Risk Score."
+        ]
+      }
+    },
+    "robustness_original_scenarios": {
+      "301": {
+        "hybrid": {
+          "tp": 38,
+          "fp": 3,
+          "fn": 0,
+          "tn": 95,
+          "precision": 0.9268,
+          "recall": 1.0,
+          "f1": 0.962,
+          "false_positive_rate": 0.0306,
+          "instances_detected": "13/13",
+          "alerts": 23,
+          "alerts_not_matching_attacks": 3
+        },
+        "ml_only": {
+          "tp": 32,
+          "fp": 1,
+          "fn": 6,
+          "tn": 97,
+          "precision": 0.9697,
+          "recall": 0.8421,
+          "f1": 0.9014,
+          "false_positive_rate": 0.0102,
+          "instances_detected": "11/13"
+        },
+        "rules_only": {
+          "tp": 38,
+          "fp": 20,
+          "fn": 0,
+          "tn": 78,
+          "precision": 0.6552,
+          "recall": 1.0,
+          "f1": 0.7917,
+          "false_positive_rate": 0.2041,
+          "instances_detected": "13/13"
+        },
+        "brier_all_units": 0.0251,
+        "ece_all_units": 0.059,
+        "brier_legacy_alerts_only": 0.0819
+      },
+      "302": {
+        "hybrid": {
+          "tp": 38,
+          "fp": 3,
+          "fn": 0,
+          "tn": 96,
+          "precision": 0.9268,
+          "recall": 1.0,
+          "f1": 0.962,
+          "false_positive_rate": 0.0303,
+          "instances_detected": "13/13",
+          "alerts": 23,
+          "alerts_not_matching_attacks": 3
+        },
+        "ml_only": {
+          "tp": 23,
+          "fp": 6,
+          "fn": 15,
+          "tn": 93,
+          "precision": 0.7931,
+          "recall": 0.6053,
+          "f1": 0.6866,
+          "false_positive_rate": 0.0606,
+          "instances_detected": "10/13"
+        },
+        "rules_only": {
+          "tp": 38,
+          "fp": 20,
+          "fn": 0,
+          "tn": 79,
+          "precision": 0.6552,
+          "recall": 1.0,
+          "f1": 0.7917,
+          "false_positive_rate": 0.202,
+          "instances_detected": "13/13"
+        },
+        "brier_all_units": 0.0401,
+        "ece_all_units": 0.0497,
+        "brier_legacy_alerts_only": 0.1177
+      },
+      "303": {
+        "hybrid": {
+          "tp": 38,
+          "fp": 4,
+          "fn": 0,
+          "tn": 104,
+          "precision": 0.9048,
+          "recall": 1.0,
+          "f1": 0.95,
+          "false_positive_rate": 0.037,
+          "instances_detected": "13/13",
+          "alerts": 24,
+          "alerts_not_matching_attacks": 4
+        },
+        "ml_only": {
+          "tp": 21,
+          "fp": 2,
+          "fn": 17,
+          "tn": 106,
+          "precision": 0.913,
+          "recall": 0.5526,
+          "f1": 0.6885,
+          "false_positive_rate": 0.0185,
+          "instances_detected": "9/13"
+        },
+        "rules_only": {
+          "tp": 38,
+          "fp": 19,
+          "fn": 0,
+          "tn": 89,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "false_positive_rate": 0.1759,
+          "instances_detected": "13/13"
+        },
+        "brier_all_units": 0.0239,
+        "ece_all_units": 0.0606,
+        "brier_legacy_alerts_only": 0.0992
+      }
+    },
+    "robustness_seeds": [
+      301,
+      302,
+      303
+    ],
+    "spread": {
+      "hybrid.precision": {
+        "mean": 0.9195,
+        "min": 0.9048,
+        "max": 0.9268
+      },
+      "hybrid.recall": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "hybrid.false_positive_rate": {
+        "mean": 0.0326,
+        "min": 0.0303,
+        "max": 0.037
+      },
+      "hybrid.f1": {
+        "mean": 0.958,
+        "min": 0.95,
+        "max": 0.962
+      },
+      "ml_only.recall": {
+        "mean": 0.6667,
+        "min": 0.5526,
+        "max": 0.8421
+      },
+      "ml_only.false_positive_rate": {
+        "mean": 0.0298,
+        "min": 0.0102,
+        "max": 0.0606
+      }
+    },
+    "extended_scenarios_robustness_seeds": {
+      "SCN-SVC-ETL-COMPROMISE": {
+        "instances": 3,
+        "rules_only": 3,
+        "ml_only_legacy": 0,
+        "ml_only": 3,
+        "hybrid": 3
+      },
+      "SCN-SVC-INVENTORY-COMPROMISE": {
+        "instances": 6,
+        "rules_only": 6,
+        "ml_only_legacy": 0,
+        "ml_only": 3,
+        "hybrid": 6
+      },
+      "SCN-SVC-INVENTORY-PERSISTENCE": {
+        "instances": 3,
+        "rules_only": 3,
+        "ml_only_legacy": 0,
+        "ml_only": 3,
+        "hybrid": 3
+      },
+      "SCN-STEALTH-SINGLE-ACTION-IAM": {
+        "instances": 3,
+        "rules_only": 3,
+        "ml_only_legacy": 1,
+        "ml_only": 2,
+        "hybrid": 3
+      },
+      "SCN-STEALTH-SINGLE-ACTION-DISCOVERY": {
+        "instances": 3,
+        "rules_only": 0,
+        "ml_only_legacy": 0,
+        "ml_only": 0,
+        "hybrid": 0
+      },
+      "SCN-STEALTH-SLOW-DISCOVERY": {
+        "instances": 3,
+        "rules_only": 0,
+        "ml_only_legacy": 0,
+        "ml_only": 2,
+        "hybrid": 2
+      },
+      "SCN-STEALTH-SLOW-EXFIL": {
+        "instances": 3,
+        "rules_only": 0,
+        "ml_only_legacy": 0,
+        "ml_only": 2,
+        "hybrid": 2
+      },
+      "SCN-STEALTH-NEW-ORIGIN": {
+        "instances": 3,
+        "rules_only": 0,
+        "ml_only_legacy": 0,
+        "ml_only": 0,
+        "hybrid": 0
+      }
+    },
+    "calibration": {
+      "protocol": {
+        "train": "benign baseline of each seed (model training only)",
+        "calibration_seeds": [
+          201,
+          202,
+          203,
+          204
+        ],
+        "test_seeds": [
+          42
+        ],
+        "robustness_seeds": [
+          301,
+          302,
+          303
+        ],
+        "population": "all evaluation units (TN and FN included)"
+      },
+      "original": {
+        "calibration_set": {
+          "n": 553,
+          "positives": 152,
+          "raw": {
+            "n": 553,
+            "positives": 152,
+            "prevalence": 0.2749,
+            "brier_score": 0.029,
+            "ece": 0.0642,
+            "roc_auc": 0.9973,
+            "brier_skill_vs_prevalence": 0.8543
+          }
+        },
+        "selection": {
+          "n": 553,
+          "positives": 152,
+          "negatives": 401,
+          "cv_brier": {
+            "raw": 0.029,
+            "platt": 0.0197,
+            "isotonic": 0.0089
+          },
+          "isotonic_note": "not eligible: n=553 < 1000 (step function would overfit)",
+          "selected": "platt",
+          "calibrated": true
+        },
+        "calibrator": {
+          "method": "platt",
+          "params": {
+            "a": 18.8407851212151,
+            "b": -12.285110678555027
+          },
+          "fitted_on": {
+            "n": 553,
+            "positives": 152,
+            "negatives": 401,
+            "cv_brier": {
+              "raw": 0.029,
+              "platt": 0.0197,
+              "isotonic": 0.0089
+            },
+            "isotonic_note": "not eligible: n=553 < 1000 (step function would overfit)",
+            "selected": "platt",
+            "calibrated": true,
+            "calibration_seeds": [
+              201,
+              202,
+              203,
+              204
+            ],
+            "scenario_set": "original"
+          },
+          "format": 1
+        },
+        "test": {
+          "seed_42_original_scenarios": {
+            "before": {
+              "n": 142,
+              "positives": 38,
+              "prevalence": 0.2676,
+              "brier_score": 0.0258,
+              "ece": 0.0614,
+              "roc_auc": 0.9965,
+              "brier_skill_vs_prevalence": 0.8685
+            },
+            "after": {
+              "n": 142,
+              "positives": 38,
+              "prevalence": 0.2676,
+              "brier_score": 0.0158,
+              "ece": 0.0308,
+              "roc_auc": 0.9965,
+              "brier_skill_vs_prevalence": 0.9192
+            },
+            "bins_before": [
+              {
+                "bin": "[0.0, 0.1)",
+                "lo": 0.0,
+                "hi": 0.1,
+                "count": 85,
+                "mean_predicted": 0.0,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.1, 0.2)",
+                "lo": 0.1,
+                "hi": 0.2,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.2, 0.3)",
+                "lo": 0.2,
+                "hi": 0.30000000000000004,
+                "count": 15,
+                "mean_predicted": 0.20999999999999996,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.3, 0.4)",
+                "lo": 0.30000000000000004,
+                "hi": 0.4,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.4, 0.5)",
+                "lo": 0.4,
+                "hi": 0.5,
+                "count": 1,
+                "mean_predicted": 0.4,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.5, 0.6)",
+                "lo": 0.5,
+                "hi": 0.6000000000000001,
+                "count": 1,
+                "mean_predicted": 0.6,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.6, 0.7)",
+                "lo": 0.6000000000000001,
+                "hi": 0.7000000000000001,
+                "count": 11,
+                "mean_predicted": 0.697958041958042,
+                "observed_fraction": 0.9090909090909091
+              },
+              {
+                "bin": "[0.7, 0.8)",
+                "lo": 0.7000000000000001,
+                "hi": 0.8,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.8, 0.9)",
+                "lo": 0.8,
+                "hi": 0.9,
+                "count": 25,
+                "mean_predicted": 0.8717230769230769,
+                "observed_fraction": 0.96
+              },
+              {
+                "bin": "[0.9, 1.0]",
+                "lo": 0.9,
+                "hi": 1.0,
+                "count": 4,
+                "mean_predicted": 0.9890579199999999,
+                "observed_fraction": 1.0
+              }
+            ],
+            "bins_after": [
+              {
+                "bin": "[0.0, 0.1)",
+                "lo": 0.0,
+                "hi": 0.1,
+                "count": 101,
+                "mean_predicted": 0.0001247761923070407,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.1, 0.2)",
+                "lo": 0.1,
+                "hi": 0.2,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.2, 0.3)",
+                "lo": 0.2,
+                "hi": 0.30000000000000004,
+                "count": 1,
+                "mean_predicted": 0.2727648903192687,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.3, 0.4)",
+                "lo": 0.30000000000000004,
+                "hi": 0.4,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.4, 0.5)",
+                "lo": 0.4,
+                "hi": 0.5,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.5, 0.6)",
+                "lo": 0.5,
+                "hi": 0.6000000000000001,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.6, 0.7)",
+                "lo": 0.6000000000000001,
+                "hi": 0.7000000000000001,
+                "count": 1,
+                "mean_predicted": 0.6178059356396837,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.7, 0.8)",
+                "lo": 0.7000000000000001,
+                "hi": 0.8,
+                "count": 10,
+                "mean_predicted": 0.711655685939214,
+                "observed_fraction": 1.0
+              },
+              {
+                "bin": "[0.8, 0.9)",
+                "lo": 0.8,
+                "hi": 0.9,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.9, 1.0]",
+                "lo": 0.9,
+                "hi": 1.0,
+                "count": 29,
+                "mean_predicted": 0.9856140575992262,
+                "observed_fraction": 0.9655172413793104
+              }
+            ]
+          }
+        }
+      },
+      "extended": {
+        "calibration_set": {
+          "n": 656,
+          "positives": 260,
+          "raw": {
+            "n": 656,
+            "positives": 260,
+            "prevalence": 0.3963,
+            "brier_score": 0.1399,
+            "ece": 0.159,
+            "roc_auc": 0.8265,
+            "brier_skill_vs_prevalence": 0.4153
+          }
+        },
+        "selection": {
+          "n": 656,
+          "positives": 260,
+          "negatives": 396,
+          "cv_brier": {
+            "raw": 0.1399,
+            "platt": 0.1251,
+            "isotonic": 0.1131
+          },
+          "isotonic_note": "not eligible: n=656 < 1000 (step function would overfit)",
+          "selected": "platt",
+          "calibrated": true
+        },
+        "calibrator": {
+          "method": "platt",
+          "params": {
+            "a": 4.808223014702436,
+            "b": -1.7758637863357343
+          },
+          "fitted_on": {
+            "n": 656,
+            "positives": 260,
+            "negatives": 396,
+            "cv_brier": {
+              "raw": 0.1399,
+              "platt": 0.1251,
+              "isotonic": 0.1131
+            },
+            "isotonic_note": "not eligible: n=656 < 1000 (step function would overfit)",
+            "selected": "platt",
+            "calibrated": true,
+            "calibration_seeds": [
+              201,
+              202,
+              203,
+              204
+            ],
+            "scenario_set": "extended"
+          },
+          "format": 1
+        },
+        "test": {
+          "seed_42_extended_scenarios": {
+            "before": {
+              "n": 170,
+              "positives": 65,
+              "prevalence": 0.3824,
+              "brier_score": 0.1517,
+              "ece": 0.1841,
+              "roc_auc": 0.7978,
+              "brier_skill_vs_prevalence": 0.3576
+            },
+            "after": {
+              "n": 170,
+              "positives": 65,
+              "prevalence": 0.3824,
+              "brier_score": 0.1309,
+              "ece": 0.0881,
+              "roc_auc": 0.7978,
+              "brier_skill_vs_prevalence": 0.4456
+            },
+            "bins_before": [
+              {
+                "bin": "[0.0, 0.1)",
+                "lo": 0.0,
+                "hi": 0.1,
+                "count": 108,
+                "mean_predicted": 0.0,
+                "observed_fraction": 0.2037037037037037
+              },
+              {
+                "bin": "[0.1, 0.2)",
+                "lo": 0.1,
+                "hi": 0.2,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.2, 0.3)",
+                "lo": 0.2,
+                "hi": 0.30000000000000004,
+                "count": 15,
+                "mean_predicted": 0.20999999999999996,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.3, 0.4)",
+                "lo": 0.30000000000000004,
+                "hi": 0.4,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.4, 0.5)",
+                "lo": 0.4,
+                "hi": 0.5,
+                "count": 1,
+                "mean_predicted": 0.4,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.5, 0.6)",
+                "lo": 0.5,
+                "hi": 0.6000000000000001,
+                "count": 1,
+                "mean_predicted": 0.6,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.6, 0.7)",
+                "lo": 0.6000000000000001,
+                "hi": 0.7000000000000001,
+                "count": 12,
+                "mean_predicted": 0.6981282051282052,
+                "observed_fraction": 0.9166666666666666
+              },
+              {
+                "bin": "[0.7, 0.8)",
+                "lo": 0.7000000000000001,
+                "hi": 0.8,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.8, 0.9)",
+                "lo": 0.8,
+                "hi": 0.9,
+                "count": 26,
+                "mean_predicted": 0.8689644970414202,
+                "observed_fraction": 0.9615384615384616
+              },
+              {
+                "bin": "[0.9, 1.0]",
+                "lo": 0.9,
+                "hi": 1.0,
+                "count": 7,
+                "mean_predicted": 0.9828902399999999,
+                "observed_fraction": 1.0
+              }
+            ],
+            "bins_after": [
+              {
+                "bin": "[0.0, 0.1)",
+                "lo": 0.0,
+                "hi": 0.1,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.1, 0.2)",
+                "lo": 0.1,
+                "hi": 0.2,
+                "count": 108,
+                "mean_predicted": 0.1448146244716193,
+                "observed_fraction": 0.2037037037037037
+              },
+              {
+                "bin": "[0.2, 0.3)",
+                "lo": 0.2,
+                "hi": 0.30000000000000004,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.3, 0.4)",
+                "lo": 0.30000000000000004,
+                "hi": 0.4,
+                "count": 15,
+                "mean_predicted": 0.31731535266887195,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.4, 0.5)",
+                "lo": 0.4,
+                "hi": 0.5,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.5, 0.6)",
+                "lo": 0.5,
+                "hi": 0.6000000000000001,
+                "count": 1,
+                "mean_predicted": 0.536789745869737,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.6, 0.7)",
+                "lo": 0.6000000000000001,
+                "hi": 0.7000000000000001,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.7, 0.8)",
+                "lo": 0.7000000000000001,
+                "hi": 0.8,
+                "count": 1,
+                "mean_predicted": 0.7519556942348242,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.8, 0.9)",
+                "lo": 0.8,
+                "hi": 0.9,
+                "count": 13,
+                "mean_predicted": 0.8338071345703827,
+                "observed_fraction": 0.9230769230769231
+              },
+              {
+                "bin": "[0.9, 1.0]",
+                "lo": 0.9,
+                "hi": 1.0,
+                "count": 32,
+                "mean_predicted": 0.9249065331935251,
+                "observed_fraction": 0.96875
+              }
+            ]
+          },
+          "robustness_seeds_pooled": {
+            "before": {
+              "n": 497,
+              "positives": 195,
+              "prevalence": 0.3924,
+              "brier_score": 0.1397,
+              "ece": 0.1559,
+              "roc_auc": 0.8262,
+              "brier_skill_vs_prevalence": 0.4141
+            },
+            "after": {
+              "n": 497,
+              "positives": 195,
+              "prevalence": 0.3924,
+              "brier_score": 0.1257,
+              "ece": 0.0699,
+              "roc_auc": 0.8262,
+              "brier_skill_vs_prevalence": 0.4727
+            },
+            "bins_before": [
+              {
+                "bin": "[0.0, 0.1)",
+                "lo": 0.0,
+                "hi": 0.1,
+                "count": 296,
+                "mean_predicted": 0.0,
+                "observed_fraction": 0.1858108108108108
+              },
+              {
+                "bin": "[0.1, 0.2)",
+                "lo": 0.1,
+                "hi": 0.2,
+                "count": 1,
+                "mean_predicted": 0.19999999999999996,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.2, 0.3)",
+                "lo": 0.2,
+                "hi": 0.30000000000000004,
+                "count": 42,
+                "mean_predicted": 0.21000000000000002,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.3, 0.4)",
+                "lo": 0.30000000000000004,
+                "hi": 0.4,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.4, 0.5)",
+                "lo": 0.4,
+                "hi": 0.5,
+                "count": 3,
+                "mean_predicted": 0.4000000000000001,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.5, 0.6)",
+                "lo": 0.5,
+                "hi": 0.6000000000000001,
+                "count": 18,
+                "mean_predicted": 0.5982517526692027,
+                "observed_fraction": 0.7222222222222222
+              },
+              {
+                "bin": "[0.6, 0.7)",
+                "lo": 0.6000000000000001,
+                "hi": 0.7000000000000001,
+                "count": 12,
+                "mean_predicted": 0.6920558419243986,
+                "observed_fraction": 0.5833333333333334
+              },
+              {
+                "bin": "[0.7, 0.8)",
+                "lo": 0.7000000000000001,
+                "hi": 0.8,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.8, 0.9)",
+                "lo": 0.8,
+                "hi": 0.9,
+                "count": 105,
+                "mean_predicted": 0.8723101988217967,
+                "observed_fraction": 0.9523809523809523
+              },
+              {
+                "bin": "[0.9, 1.0]",
+                "lo": 0.9,
+                "hi": 1.0,
+                "count": 20,
+                "mean_predicted": 0.9840297584422608,
+                "observed_fraction": 1.0
+              }
+            ],
+            "bins_after": [
+              {
+                "bin": "[0.0, 0.1)",
+                "lo": 0.0,
+                "hi": 0.1,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.1, 0.2)",
+                "lo": 0.1,
+                "hi": 0.2,
+                "count": 296,
+                "mean_predicted": 0.14481462447161927,
+                "observed_fraction": 0.1858108108108108
+              },
+              {
+                "bin": "[0.2, 0.3)",
+                "lo": 0.2,
+                "hi": 0.30000000000000004,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.3, 0.4)",
+                "lo": 0.30000000000000004,
+                "hi": 0.4,
+                "count": 43,
+                "mean_predicted": 0.3170752780202985,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.4, 0.5)",
+                "lo": 0.4,
+                "hi": 0.5,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.5, 0.6)",
+                "lo": 0.5,
+                "hi": 0.6000000000000001,
+                "count": 3,
+                "mean_predicted": 0.536789745869737,
+                "observed_fraction": 0.0
+              },
+              {
+                "bin": "[0.6, 0.7)",
+                "lo": 0.6000000000000001,
+                "hi": 0.7000000000000001,
+                "count": 0,
+                "mean_predicted": null,
+                "observed_fraction": null
+              },
+              {
+                "bin": "[0.7, 0.8)",
+                "lo": 0.7000000000000001,
+                "hi": 0.8,
+                "count": 18,
+                "mean_predicted": 0.7503818571560958,
+                "observed_fraction": 0.7222222222222222
+              },
+              {
+                "bin": "[0.8, 0.9)",
+                "lo": 0.8,
+                "hi": 0.9,
+                "count": 15,
+                "mean_predicted": 0.8376545983672552,
+                "observed_fraction": 0.6666666666666666
+              },
+              {
+                "bin": "[0.9, 1.0]",
+                "lo": 0.9,
+                "hi": 1.0,
+                "count": 122,
+                "mean_predicted": 0.924018119657726,
+                "observed_fraction": 0.9590163934426229
+              }
+            ]
+          }
+        }
+      },
+      "cross_application_extended_calibrator_on_original": {
+        "before": {
+          "n": 142,
+          "positives": 38,
+          "prevalence": 0.2676,
+          "brier_score": 0.0258,
+          "ece": 0.0614,
+          "roc_auc": 0.9965,
+          "brier_skill_vs_prevalence": 0.8685
+        },
+        "after": {
+          "n": 142,
+          "positives": 38,
+          "prevalence": 0.2676,
+          "brier_score": 0.0429,
+          "ece": 0.1443,
+          "roc_auc": 0.9965,
+          "brier_skill_vs_prevalence": 0.781
+        },
+        "note": "calibrator fitted on a different class prevalence: calibration does not transfer"
+      },
+      "claim": "Calibrated probabilities may be quoted only for the calibrator method above, fitted on the listed seeds, for the matching scenario mix, and only for the synthetic lab. Raw Threat Confidence remains an uncalibrated evidence score."
+    }
+  }
+}

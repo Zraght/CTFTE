@@ -1,0 +1,148 @@
+{
+  "legitimate_svc_inventory_run": {
+    "rule": "R-T1087-001",
+    "technique": "T1087",
+    "entity": "user:svc-inventory",
+    "first_seen": "2025-03-03T00:05:00+00:00",
+    "severity": "medium",
+    "threat_confidence": 0.21,
+    "risk_score": 20.3,
+    "is_alert": false,
+    "suppressed_reason": "service_profile_conformant",
+    "service_profile": {
+      "conformant": true,
+      "deviations": [],
+      "effect": "counter_evidence",
+      "rule_confidence_before_profile": 0.6,
+      "rule_confidence_after_profile": 0.21
+    },
+    "checks": {
+      "services": {
+        "status": "conforms",
+        "observed": [
+          "iam"
+        ]
+      },
+      "actions": {
+        "status": "conforms",
+        "observed": [
+          "ListAccessKeys",
+          "ListGroups",
+          "ListRoles",
+          "ListUsers"
+        ]
+      },
+      "resources": {
+        "status": "not_declared",
+        "observed": []
+      },
+      "origin": {
+        "status": "conforms",
+        "observed": [
+          "198.51.100.201"
+        ]
+      },
+      "schedule": {
+        "status": "conforms",
+        "observed": [
+          "2025-03-03T00:05:00+00:00",
+          "2025-03-03T00:05:55+00:00"
+        ]
+      },
+      "volume": {
+        "status": "conforms",
+        "observed": {
+          "events": 12,
+          "bytes": 0,
+          "distinct_actions": 4
+        }
+      },
+      "frequency": {
+        "status": "conforms",
+        "observed": {
+          "runs_in_day": 4
+        }
+      }
+    }
+  },
+  "compromised_svc_etl": {
+    "rule": "R-T1567-001",
+    "technique": "T1567",
+    "entity": "user:svc-etl",
+    "first_seen": "2025-03-11T14:20:00+00:00",
+    "severity": "critical",
+    "threat_confidence": 0.97,
+    "risk_score": 89.2,
+    "is_alert": true,
+    "suppressed_reason": null,
+    "service_profile": {
+      "conformant": false,
+      "deviations": [
+        "origin",
+        "schedule",
+        "volume"
+      ],
+      "effect": "deviation_evidence",
+      "rule_confidence_before_profile": 0.7,
+      "rule_confidence_after_profile": 0.925
+    },
+    "checks": {
+      "services": {
+        "status": "conforms",
+        "observed": [
+          "storage"
+        ]
+      },
+      "actions": {
+        "status": "conforms",
+        "observed": [
+          "GetObject"
+        ]
+      },
+      "resources": {
+        "status": "conforms",
+        "observed": [
+          "corp-data/reports/1.csv",
+          "corp-data/reports/110.csv",
+          "corp-data/reports/114.csv",
+          "corp-data/reports/12.csv",
+          "corp-data/reports/131.csv",
+          "corp-data/reports/142.csv",
+          "corp-data/reports/146.csv",
+          "corp-data/reports/154.csv",
+          "corp-data/reports/155.csv",
+          "corp-data/reports/162.csv"
+        ]
+      },
+      "origin": {
+        "status": "deviation",
+        "observed": [
+          "203.0.113.140"
+        ],
+        "note": "unexpected origins: ['203.0.113.140']"
+      },
+      "schedule": {
+        "status": "deviation",
+        "observed": [
+          "2025-03-11T14:20:00+00:00",
+          "2025-03-11T14:26:51+00:00"
+        ]
+      },
+      "volume": {
+        "status": "deviation",
+        "observed": {
+          "events": 50,
+          "bytes": 1000000000,
+          "distinct_actions": 1
+        },
+        "note": "bytes 1000000000 > 838860800"
+      },
+      "frequency": {
+        "status": "conforms",
+        "observed": {
+          "runs_in_day": 2
+        }
+      }
+    }
+  }
+}

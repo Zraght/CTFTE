@@ -1,0 +1,202 @@
+{
+  "privileged_users": [
+    "alice.admin",
+    "carol.secops"
+  ],
+  "service_accounts": [
+    "svc-inventory",
+    "svc-backup",
+    "svc-etl"
+  ],
+  "discovery_allowlist": [],
+  "service_profiles": [
+    {
+      "account": "svc-inventory",
+      "description": "Inventory scanner: enumerates identities every 6 hours (at minute :05).",
+      "owner": "platform-team",
+      "allowed_services": [
+        "iam"
+      ],
+      "allowed_actions": [
+        "ListUsers",
+        "ListRoles",
+        "ListGroups",
+        "ListAccessKeys"
+      ],
+      "resources": [],
+      "allowed_ip_ranges": [
+        "198.51.100.201/32"
+      ],
+      "activity_windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "00:00",
+          "end": "00:30"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "06:00",
+          "end": "06:30"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "18:00",
+          "end": "18:30"
+        }
+      ],
+      "schedule_tolerance_s": 300,
+      "limits": {
+        "discovery": {
+          "max_events": 20,
+          "max_bytes": null,
+          "max_distinct_actions": 4,
+          "max_runs_per_day": 6
+        }
+      },
+      "exceptions": []
+    },
+    {
+      "account": "svc-etl",
+      "description": "Nightly ETL: reads report objects from corp-data between 02:00 and 04:00 UTC.",
+      "owner": "data-engineering",
+      "allowed_services": [
+        "storage"
+      ],
+      "allowed_actions": [
+        "GetObject"
+      ],
+      "resources": [
+        "corp-data/reports/*"
+      ],
+      "allowed_ip_ranges": [
+        "198.51.100.203/32"
+      ],
+      "activity_windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "02:00",
+          "end": "04:00"
+        }
+      ],
+      "schedule_tolerance_s": 300,
+      "limits": {
+        "download": {
+          "max_events": 60,
+          "max_bytes": 838860800,
+          "max_distinct_actions": null,
+          "max_runs_per_day": 2
+        }
+      },
+      "exceptions": []
+    },
+    {
+      "account": "svc-backup",
+      "description": "Nightly backup: reads report objects between 00:30 and 02:00 UTC.",
+      "owner": "infrastructure",
+      "allowed_services": [
+        "storage"
+      ],
+      "allowed_actions": [
+        "GetObject"
+      ],
+      "resources": [
+        "corp-data/reports/*"
+      ],
+      "allowed_ip_ranges": [
+        "198.51.100.202/32"
+      ],
+      "activity_windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "00:30",
+          "end": "02:00"
+        }
+      ],
+      "schedule_tolerance_s": 300,
+      "limits": {
+        "download": {
+          "max_events": 40,
+          "max_bytes": 314572800,
+          "max_distinct_actions": null,
+          "max_runs_per_day": 2
+        }
+      },
+      "exceptions": []
+    }
+  ],
+  "trusted_ip_prefixes": [
+    "198.51.100.0/24"
+  ],
+  "asset_criticality": {
+    "iam": 0.9,
+    "identity": 0.5,
+    "storage": 0.7,
+    "compute": 0.6
+  },
+  "default_asset_criticality": 0.4,
+  "authorized_changes": [
+    {
+      "ticket": "CHG-1042",
+      "actor": "alice.admin",
+      "actions": [
+        "AttachUserPolicy"
+      ],
+      "target_user": "erin.ops",
+      "start": "2025-03-11T09:30:00Z",
+      "end": "2025-03-11T11:00:00Z"
+    }
+  ]
+}

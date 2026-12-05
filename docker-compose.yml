@@ -1,0 +1,74 @@
+# Local/lab stack: API + PostgreSQL.
+# Secrets are read from ./secrets/*.txt (create them with `python scripts/generate_secrets.py`).
+# They are mounted as Docker secrets under /run/secrets and never baked into images or env vars.
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ctfte
+      POSTGRES_USER: ctfte
+      POSTGRES_PASSWORD_FILE: /run/secrets/ctfte_db_password
+    secrets:
+      - ctfte_db_password
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ctfte -d ctfte"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - backend
+    # No ports are published: the database is reachable only from the compose network.
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      CTFTE_ENV: ${CTFTE_ENV:-development}
+      CTFTE_DB_HOST: db
+      CTFTE_DB_PORT: "5432"
+      CTFTE_DB_NAME: ctfte
+      CTFTE_DB_USER: ctfte
+      CTFTE_DATA_DIR: /app/data
+      CTFTE_CONTEXT_FILE: /app/config/lab_context.json
+      CTFTE_LOG_JSON: "true"
+    secrets:
+      - ctfte_db_password
+      - ctfte_api_key_pepper
+      - ctfte_bootstrap_admin_key
+      - ctfte_evidence_signing_key_b64
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ctfte_data:/app/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - backend
+
+secrets:
+  ctfte_db_password:
+    file: ./secrets/ctfte_db_password.txt
+  ctfte_api_key_pepper:
+    file: ./secrets/ctfte_api_key_pepper.txt
+  ctfte_bootstrap_admin_key:
+    file: ./secrets/ctfte_bootstrap_admin_key.txt
+  ctfte_evidence_signing_key_b64:
+    file: ./secrets/ctfte_evidence_signing_key_b64.txt
+
+volumes:
+  pgdata:
+  ctfte_data:
+
+networks:
+  backend:
