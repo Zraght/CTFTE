@@ -1,4 +1,4 @@
-🌐 English version [README.md]
+🌐 English version [README.md](README.md)
 
 # CTFTE — Cloud Threat Detection, Forensics & Triage Engine
 
